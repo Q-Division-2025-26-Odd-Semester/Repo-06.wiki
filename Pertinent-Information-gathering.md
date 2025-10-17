@@ -1,5 +1,5 @@
 
-#Pertinent information table
+# Pertinent information table
 
 
 | SL.NO | Components of parts used | Mechanism/working principle identified | Links |
